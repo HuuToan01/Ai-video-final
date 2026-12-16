@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Video Studio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <div class="container">
+      <h1>✨ AI VIDEO STUDIO</h1>
+      <p>Tạo video AI chuẩn TikTok 9:16</p>
+
+      <label>Chọn chế độ tạo video</label>
+      <select id="mode">
+        <option value="text">Văn bản thành video</option>
+        <option value="image">Hình ảnh thành video</option>
+      </select>
+
+      <label>Mô tả video</label>
+      <textarea id="prompt" placeholder="Ví dụ: Cô gái giới thiệu sản phẩm, chuyển động tự nhiên..."></textarea>
+
+      <label>Chọn ảnh</label>
+      <input type="file" id="image" accept="image/*">
+
+      <label>Thời lượng</label>
+      <select id="duration">
+        <option value="5">5 giây</option>
+        <option value="10">10 giây</option>
+      </select>
+
+      <label>Tỷ lệ khung hình</label>
+      <select disabled>
+        <option>9:16 - TikTok</option>
+      </select>
+
+      <button id="generate">✨ TẠO VIDEO AI</button>
+
+      <div id="status">Sẵn sàng tạo video</div>
+
+      <video id="preview" controls playsinline></video>
+
+      <a id="download" hidden download="video-tiktok.mp4">
+        ⬇ TẢI VIDEO MP4
+      </a>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
